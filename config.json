@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "arduino/setup-task",
+    "synced_tag": "v3.0.0",
+    "synced_commit": "c0bc642852239c2689f73f4ea6459c29405f3c52",
+    "archived": false
+  }
+}
